@@ -1,6 +1,6 @@
 # RR Raj OfficePro — Public Security & User-Verification Hub
 
-> **“We don’t ask for blind trust behind closed doors. Our real auditors are our users.”**
+**“We don’t ask for blind trust behind closed doors. Our real auditors are our users.”**
 
 Official Flagship Website: **[https://www.rrrajofficepro.com](https://www.rrrajofficepro.com)**  
 Official Suite Overview: **[rrraj-officepro/suite](https://github.com/rrraj-officepro/suite)**  
